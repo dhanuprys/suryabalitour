@@ -74,47 +74,53 @@
 				</div>
 
 				<!-- Actions & Slideshow Indicators -->
-				<div class="flex items-center gap-5 pt-2">
+				<div class="flex flex-wrap items-center gap-4 pt-2 sm:gap-5">
 					<a
 						href={`/packages/${slide.tourSlug}`}
-						class="inline-block rounded-xl bg-white px-6 py-3 text-xs font-semibold text-black transition-all hover:bg-white/90 sm:text-sm"
+						class="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-white px-6 py-2.5 text-xs font-semibold text-black transition-all hover:bg-white/90 sm:text-sm"
 					>
 						{slide.buttonText}
 					</a>
 
-					<!-- Minimalist Slideshow Indicators -->
+					<!-- Minimalist Slideshow Indicators with Accessible Touch Targets -->
 					{#if slideCount > 1}
-						<div class="flex items-center gap-2">
+						<div class="flex items-center gap-1 sm:gap-2">
 							<button
 								type="button"
 								onclick={prevSlide}
-								class="flex size-8 items-center justify-center rounded-full text-white/40 transition-colors hover:text-white"
+								class="flex size-11 items-center justify-center rounded-full text-white/50 transition-colors hover:bg-white/10 hover:text-white focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none"
 								aria-label="Previous slide"
 							>
-								<ChevronLeftIcon class="size-4" />
+								<ChevronLeftIcon class="size-5" />
 							</button>
 
-							<div class="flex items-center gap-1.5">
+							<div class="flex items-center gap-1" role="tablist" aria-label="Slides">
 								{#each spotlightSlides, idx (idx)}
 									<button
 										type="button"
+										role="tab"
 										onclick={() => (currentIndex = idx)}
-										class="h-1 rounded-full transition-all duration-500 ease-out {idx ===
-										currentIndex
-											? 'w-6 bg-white'
-											: 'w-1.5 bg-white/30 hover:bg-white/60'}"
+										class="group flex min-h-[44px] min-w-[28px] items-center justify-center px-1 py-3 focus-visible:outline-none"
 										aria-label={`Go to slide ${idx + 1}`}
-									></button>
+										aria-selected={idx === currentIndex}
+									>
+										<span
+											class="h-1 rounded-full transition-all duration-500 ease-out {idx ===
+											currentIndex
+												? 'w-6 bg-white'
+												: 'w-2 bg-white/30 group-hover:bg-white/60'}"
+										></span>
+									</button>
 								{/each}
 							</div>
 
 							<button
 								type="button"
 								onclick={nextSlide}
-								class="flex size-8 items-center justify-center rounded-full text-white/40 transition-colors hover:text-white"
+								class="flex size-11 items-center justify-center rounded-full text-white/50 transition-colors hover:bg-white/10 hover:text-white focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none"
 								aria-label="Next slide"
 							>
-								<ChevronRightIcon class="size-4" />
+								<ChevronRightIcon class="size-5" />
 							</button>
 						</div>
 					{/if}
