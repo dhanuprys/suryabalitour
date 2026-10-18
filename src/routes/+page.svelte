@@ -2,6 +2,7 @@
 	import {
 		HeaderBlock,
 		HeroBlock,
+		ThirdPartyListingsBlock,
 		ExploreDestinationsBlock,
 		WondersSectionBlock,
 		CuratedGuidesBlock,
@@ -54,6 +55,7 @@
 
 <main class="overflow-x-hidden">
 	<HeroBlock />
+	<ThirdPartyListingsBlock />
 	<ExploreDestinationsBlock />
 	<WondersSectionBlock />
 	<CuratedGuidesBlock />

@@ -48,8 +48,9 @@ export function generateAgencySchema() {
 		],
 		sameAs: [
 			'https://instagram.com/surya_bali_tour',
-			'https://tiktok.com/@suryabalitour',
-			'https://facebook.com/suryabalitour'
+			'https://www.tiktok.com/@surya_bali_tour',
+			'https://www.facebook.com/share/1CCq5JW4nQ',
+			'https://www.tripadvisor.com/Attraction_Review-g297694-d34673922-Reviews-Surya_Bali_Tour-Denpasar_Bali.html'
 		]
 	};
 }

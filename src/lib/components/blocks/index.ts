@@ -1,5 +1,6 @@
 export { default as HeaderBlock } from './HeaderBlock.svelte';
 export { default as HeroBlock } from './HeroBlock.svelte';
+export { default as ThirdPartyListingsBlock } from './ThirdPartyListingsBlock.svelte';
 export { default as ExploreDestinationsBlock } from './ExploreDestinationsBlock.svelte';
 export { default as WondersSectionBlock } from './WondersSectionBlock.svelte';
 export { default as CuratedGuidesBlock } from './CuratedGuidesBlock.svelte';
