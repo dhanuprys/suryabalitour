@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { ArrowRightIcon, MessageCircleIcon } from '@lucide/svelte';
 	import { howToBookData } from '#lib/data';
+	import { ShimmerImage } from '#lib/components/ui';
 
 	const whatsappUrl = `https://wa.me/${howToBookData.whatsappNumber}?text=${encodeURIComponent(howToBookData.whatsappMessage)}`;
 </script>
@@ -43,14 +44,14 @@
 				</div>
 
 				<!-- Floating Illustration -->
-				<div class="aspect-4/3 w-full overflow-hidden rounded-2xl bg-neutral-100">
-					<img
-						alt={step.title}
-						class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-						src={step.image}
-						loading="lazy"
-					/>
-				</div>
+				<ShimmerImage
+					alt={step.title}
+					containerClass="relative aspect-4/3 w-full overflow-hidden rounded-2xl bg-neutral-100"
+					class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+					src={step.image}
+					theme="light"
+					loading="lazy"
+				/>
 
 				<!-- Step Content -->
 				<div class="flex flex-1 flex-col justify-between space-y-3">

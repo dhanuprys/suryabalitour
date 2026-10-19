@@ -48,7 +48,8 @@
 		name="twitter:image"
 		content="https://res.cloudinary.com/spsms1n0/image/upload/v1791717377/thumbnail-suryabalitour.png"
 	/>
-	{@html `<script type="application/ld+json">${JSON.stringify(agencySchema)}</script>`}
+	<!-- eslint-disable-next-line svelte/no-at-html-tags -->
+	{@html `<script type="application/ld+json">${JSON.stringify(agencySchema)}<` + `/script>`}
 </svelte:head>
 
 <HeaderBlock />

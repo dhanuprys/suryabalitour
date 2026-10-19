@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { wonderHighlights } from '#lib/data';
+	import ShimmerImage from '#lib/components/ui/ShimmerImage.svelte';
 </script>
 
 <section class="pt-16 sm:pt-24">
@@ -10,11 +11,16 @@
 				<div
 					class="relative flex min-h-[420px] flex-col justify-center bg-black px-6 py-16 text-white sm:px-12 md:px-16 lg:min-h-[60vh] lg:px-20"
 				>
-					<img
-						alt="Background texture"
-						class="absolute inset-0 h-full w-full object-cover opacity-10"
-						src={wonder.image}
-					/>
+					<div class="pointer-events-none absolute inset-0 opacity-10">
+						<ShimmerImage
+							alt=""
+							src={wonder.image}
+							wrapperClass="h-full w-full"
+							imgClass="h-full w-full object-cover"
+							loading="lazy"
+							theme="dark"
+						/>
+					</div>
 					<div class="relative z-10 space-y-4">
 						<span class="text-xs font-semibold tracking-widest text-white/60 uppercase">
 							{wonder.tag}
@@ -42,19 +48,25 @@
 
 				<!-- Image Block -->
 				<div class="relative min-h-[320px] sm:min-h-[400px] lg:min-h-[60vh]">
-					<img
+					<ShimmerImage
 						alt={wonder.tag}
-						class="absolute inset-0 h-full w-full object-cover"
 						src={wonder.image}
+						wrapperClass="absolute inset-0 h-full w-full"
+						imgClass="h-full w-full object-cover"
+						loading="lazy"
+						theme="dark"
 					/>
 				</div>
 			{:else}
 				<!-- Image Block (Order 2 on mobile, Order 1 on desktop) -->
 				<div class="relative order-2 min-h-[320px] sm:min-h-[400px] lg:order-1 lg:min-h-[60vh]">
-					<img
+					<ShimmerImage
 						alt={wonder.tag}
-						class="absolute inset-0 h-full w-full object-cover"
 						src={wonder.image}
+						wrapperClass="absolute inset-0 h-full w-full"
+						imgClass="h-full w-full object-cover"
+						loading="lazy"
+						theme="dark"
 					/>
 				</div>
 
@@ -62,11 +74,16 @@
 				<div
 					class="relative order-1 flex min-h-[420px] flex-col justify-center bg-black px-6 py-16 text-white sm:px-12 md:px-16 lg:order-2 lg:min-h-[60vh] lg:px-20"
 				>
-					<img
-						alt="Background texture"
-						class="absolute inset-0 h-full w-full object-cover opacity-10"
-						src={wonder.image}
-					/>
+					<div class="pointer-events-none absolute inset-0 opacity-10">
+						<ShimmerImage
+							alt=""
+							src={wonder.image}
+							wrapperClass="h-full w-full"
+							imgClass="h-full w-full object-cover"
+							loading="lazy"
+							theme="dark"
+						/>
+					</div>
 					<div class="relative z-10 space-y-4">
 						<span class="text-xs font-semibold tracking-widest text-white/60 uppercase">
 							{wonder.tag}

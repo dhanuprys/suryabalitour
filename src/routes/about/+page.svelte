@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { HeaderBlock, FooterBlock } from '#lib/components/blocks';
+	import { ShimmerImage } from '#lib/components/ui';
 	import { mediaPartners } from '#lib/data';
 	import { generateBreadcrumbSchema, SITE_URL } from '#lib/data/seo';
 	import mountBaturSunriseImg from '#lib/assets/images/banners/mount-batur-sunrise.webp';
@@ -38,7 +39,8 @@
 		name="twitter:image"
 		content="https://res.cloudinary.com/spsms1n0/image/upload/v1791717377/thumbnail-suryabalitour.png"
 	/>
-	{@html `<script type="application/ld+json">${JSON.stringify(breadcrumbSchema)}</script>`}
+	<!-- eslint-disable-next-line svelte/no-at-html-tags -->
+	{@html `<script type="application/ld+json">${JSON.stringify(breadcrumbSchema)}<` + `/script>`}
 </svelte:head>
 
 <HeaderBlock />
@@ -48,10 +50,14 @@
 	<section
 		class="relative flex h-[60vh] min-h-[460px] w-full items-center justify-center bg-black px-6 sm:h-[70vh] sm:min-h-[520px] sm:px-12 md:px-16 lg:px-24"
 	>
-		<img
+		<ShimmerImage
 			alt="About Surya Bali Tour"
-			class="absolute inset-0 h-full w-full object-cover opacity-35"
+			class="h-full w-full object-cover opacity-35"
+			containerClass="absolute inset-0 h-full w-full overflow-hidden"
 			src={mountBaturSunriseImg}
+			theme="dark"
+			loading="eager"
+			fetchpriority="high"
 		/>
 		<div class="absolute inset-0 bg-linear-to-b from-black/80 via-black/40 to-black"></div>
 
@@ -113,13 +119,16 @@
 		<div
 			class="relative aspect-4/3 overflow-hidden rounded-2xl shadow-xl sm:aspect-16/10 lg:col-span-7"
 		>
-			<img
+			<ShimmerImage
 				alt="Traditional Balinese Greeting and Hospitality"
 				src={greetingImg}
+				containerClass="relative h-full w-full overflow-hidden"
 				class="h-full w-full object-cover"
+				theme="dark"
+				loading="lazy"
 			/>
 			<div
-				class="absolute inset-0 bg-linear-to-t from-black/70 via-transparent to-transparent"
+				class="pointer-events-none absolute inset-0 bg-linear-to-t from-black/70 via-transparent to-transparent"
 			></div>
 			<div
 				class="absolute right-6 bottom-6 left-6 space-y-1 text-white sm:right-8 sm:bottom-8 sm:left-8"

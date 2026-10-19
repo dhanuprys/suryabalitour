@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { destinationCategories, exploreDestinations } from '#lib/data';
+	import { ShimmerImage } from '#lib/components/ui';
 
 	let activeCategory = $state('all');
 
@@ -47,10 +48,13 @@
 			<div
 				class="relative flex aspect-3/4 w-[78vw] max-w-[22rem] min-w-[17rem] shrink-0 items-end overflow-hidden rounded-2xl shadow-md sm:w-[20rem] sm:min-w-[20rem] md:w-[22rem] md:min-w-[22rem]"
 			>
-				<img
+				<ShimmerImage
 					alt={dest.title}
-					class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+					containerClass="absolute inset-0 h-full w-full overflow-hidden"
+					class="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
 					src={dest.image}
+					theme="dark"
+					loading="lazy"
 				/>
 				<div
 					class="absolute inset-x-0 bottom-0 h-4/5 bg-linear-to-t from-black via-black/60 to-transparent"

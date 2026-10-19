@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { MapPinIcon, UsersIcon } from '@lucide/svelte';
 	import { guideCategories, travelGuides } from '#lib/data';
+	import { ShimmerImage } from '#lib/components/ui';
 
 	let activeCategory = $state('all');
 
@@ -53,10 +54,13 @@
 			<div
 				class="relative flex aspect-square w-[80vw] max-w-88 min-w-68 shrink-0 items-end overflow-hidden rounded-2xl shadow-md sm:w-80 sm:min-w-80 md:w-88 md:min-w-88"
 			>
-				<img
+				<ShimmerImage
 					alt={guide.caption || guide.title}
-					class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+					containerClass="absolute inset-0 h-full w-full overflow-hidden"
+					class="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
 					src={guide.image}
+					theme="dark"
+					loading="lazy"
 				/>
 				<div
 					class="absolute inset-x-0 bottom-0 h-4/5 bg-linear-to-t from-black via-black/60 to-transparent"

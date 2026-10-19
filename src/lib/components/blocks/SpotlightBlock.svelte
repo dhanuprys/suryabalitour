@@ -129,8 +129,15 @@
 
 			<!-- Featured Image Crossfade Container -->
 			<div
-				class="relative aspect-4/3 w-full overflow-hidden rounded-2xl shadow-xl sm:aspect-16/10 lg:col-span-7"
+				class="relative aspect-4/3 w-full overflow-hidden rounded-2xl bg-neutral-900 shadow-xl sm:aspect-16/10 lg:col-span-7"
 			>
+				<!-- Ambient Shimmer Placeholder -->
+				<div class="absolute inset-0 overflow-hidden bg-neutral-900" aria-hidden="true">
+					<div
+						class="animate-shimmer absolute inset-0 -translate-x-full bg-linear-to-r from-transparent via-white/10 to-transparent"
+					></div>
+				</div>
+
 				{#each spotlightSlides as item, idx (item.id)}
 					<img
 						alt={item.title}

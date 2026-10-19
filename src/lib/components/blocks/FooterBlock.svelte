@@ -3,6 +3,7 @@
 	import scenicBaliLandscape from '#lib/assets/images/banners/scenic-bali-landscape.webp';
 	import { footerNavSections, socialLinks } from '#lib/data';
 	import { trackWhatsAppClick, trackEvent } from '#lib/analytics';
+	import ShimmerImage from '#lib/components/ui/ShimmerImage.svelte';
 </script>
 
 <footer>
@@ -11,11 +12,16 @@
 		class="relative overflow-hidden border-t border-white/10 bg-black px-6 py-20 text-white sm:px-12 sm:py-24 md:px-16 lg:px-24"
 	>
 		<!-- Atmospheric Background -->
-		<img
-			alt="Scenic Bali Landscape"
-			class="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover opacity-30"
-			src={scenicBaliLandscape}
-		/>
+		<div class="pointer-events-none absolute inset-0 z-0 opacity-30">
+			<ShimmerImage
+				alt="Scenic Bali Landscape"
+				src={scenicBaliLandscape}
+				wrapperClass="h-full w-full"
+				imgClass="h-full w-full object-cover"
+				loading="lazy"
+				theme="dark"
+			/>
+		</div>
 		<div
 			class="pointer-events-none absolute inset-0 z-0 bg-linear-to-b from-black/80 via-black/40 to-black"
 		></div>

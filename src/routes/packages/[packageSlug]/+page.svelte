@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { HeaderBlock, FooterBlock } from '#lib/components/blocks';
+	import { ShimmerImage } from '#lib/components/ui';
 	import type { PageData } from './$types';
 	import {
 		generateTourSchema,
@@ -123,9 +124,10 @@
 	<meta property="og:image" content={tour.heroImage} />
 	<meta name="twitter:title" content="{tour.title} | Surya Bali Tour" />
 	<meta name="twitter:description" content={tour.overview} />
-	<meta name="twitter:image" content={tour.heroImage} />
-	{@html `<script type="application/ld+json">${JSON.stringify(tourSchema)}</script>`}
-	{@html `<script type="application/ld+json">${JSON.stringify(breadcrumbSchema)}</script>`}
+	<!-- eslint-disable-next-line svelte/no-at-html-tags -->
+	{@html `<script type="application/ld+json">${JSON.stringify(tourSchema)}<` + `/script>`}
+	<!-- eslint-disable-next-line svelte/no-at-html-tags -->
+	{@html `<script type="application/ld+json">${JSON.stringify(breadcrumbSchema)}<` + `/script>`}
 </svelte:head>
 
 <HeaderBlock />
@@ -135,10 +137,14 @@
 	<section
 		class="relative flex h-[60vh] min-h-[460px] w-full items-end bg-black px-6 pb-12 sm:h-[70vh] sm:min-h-[520px] sm:px-12 sm:pb-16 md:px-16 lg:px-24"
 	>
-		<img
+		<ShimmerImage
 			alt={tour.title}
-			class="absolute inset-0 h-full w-full object-cover opacity-40"
+			containerClass="absolute inset-0 h-full w-full overflow-hidden"
+			class="h-full w-full object-cover opacity-40"
 			src={tour.heroImage}
+			theme="dark"
+			loading="eager"
+			fetchpriority="high"
 		/>
 		<div class="absolute inset-0 bg-linear-to-t from-black via-black/40 to-black/70"></div>
 
@@ -238,10 +244,13 @@
 							<div class="group space-y-4">
 								{#if highlight.image}
 									<div class="aspect-16/10 overflow-hidden rounded-2xl">
-										<img
+										<ShimmerImage
 											src={highlight.image}
 											alt={highlight.title}
+											containerClass="relative h-full w-full overflow-hidden"
 											class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+											theme="dark"
+											loading="lazy"
 										/>
 									</div>
 								{/if}
@@ -308,10 +317,13 @@
 								onclick={() => (activeGalleryImage = photo.url)}
 								class="group relative aspect-square overflow-hidden rounded-xl border border-white/10 bg-neutral-900 text-left focus:outline-none"
 							>
-								<img
+								<ShimmerImage
 									src={photo.url}
 									alt={photo.alt}
+									containerClass="relative h-full w-full overflow-hidden"
 									class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+									theme="dark"
+									loading="lazy"
 								/>
 								<div
 									class="absolute inset-0 flex items-center justify-center bg-black/40 p-2 text-center text-xs font-semibold text-white opacity-0 transition-opacity group-hover:opacity-100"
@@ -701,10 +713,13 @@
 							href={`/packages/${rec.slug}`}
 							class="relative block aspect-16/10 overflow-hidden rounded-2xl"
 						>
-							<img
+							<ShimmerImage
 								src={rec.heroImage}
 								alt={rec.title}
+								containerClass="relative h-full w-full overflow-hidden"
 								class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+								theme="dark"
+								loading="lazy"
 							/>
 							<div
 								class="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent"
@@ -791,7 +806,14 @@
 		onkeydown={(e) => e.key === 'Escape' && (activeGalleryImage = null)}
 	>
 		<div class="relative max-h-[90vh] max-w-4xl overflow-hidden rounded-2xl border border-white/20">
-			<img src={activeGalleryImage} alt="Gallery Zoom" class="h-full w-full object-contain" />
+			<ShimmerImage
+				src={activeGalleryImage}
+				alt="Gallery Zoom"
+				wrapperClass="h-full w-full"
+				imgClass="max-h-[90vh] w-full object-contain"
+				loading="eager"
+				theme="dark"
+			/>
 			<button
 				type="button"
 				onclick={() => (activeGalleryImage = null)}

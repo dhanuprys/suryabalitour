@@ -1,14 +1,19 @@
 <script lang="ts">
 	import { mediaPartners } from '#lib/data';
 	import { trackEvent } from '#lib/analytics';
+	import { ShimmerImage } from '#lib/components/ui';
 	import scenicBaliLandscape from '#lib/assets/images/banners/scenic-bali-landscape.webp';
 </script>
 
 <section class="relative min-h-screen w-full overflow-hidden bg-black">
-	<img
-		class="absolute inset-0 h-full w-full object-cover opacity-60"
+	<ShimmerImage
+		class="h-full w-full object-cover opacity-60"
+		containerClass="absolute inset-0 h-full w-full overflow-hidden"
 		alt="Scenic Bali Landscape"
 		src={scenicBaliLandscape}
+		theme="dark"
+		loading="eager"
+		fetchpriority="high"
 	/>
 	<div class="absolute inset-0 bg-linear-to-b from-black/80 via-transparent to-black"></div>
 

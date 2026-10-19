@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { HeaderBlock, FooterBlock } from '#lib/components/blocks';
+	import { ShimmerImage } from '#lib/components/ui';
 	import { tourPackages } from '#lib/data';
 	import { generateBreadcrumbSchema, SITE_URL } from '#lib/data/seo';
 	import mountBaturSunriseImg from '#lib/assets/images/banners/mount-batur-sunrise.webp';
@@ -56,10 +57,7 @@
 
 	// Reset page number whenever search/filters change
 	$effect(() => {
-		searchQuery;
-		selectedType;
-		sortBy;
-		itemsPerPage;
+		void [searchQuery, selectedType, sortBy, itemsPerPage];
 		currentPage = 1;
 	});
 
@@ -138,7 +136,8 @@
 		name="twitter:image"
 		content="https://res.cloudinary.com/spsms1n0/image/upload/v1791717377/thumbnail-suryabalitour.png"
 	/>
-	{@html `<script type="application/ld+json">${JSON.stringify(breadcrumbSchema)}</script>`}
+	<!-- eslint-disable-next-line svelte/no-at-html-tags -->
+	{@html `<script type="application/ld+json">${JSON.stringify(breadcrumbSchema)}<` + `/script>`}
 </svelte:head>
 
 <HeaderBlock />
@@ -148,10 +147,14 @@
 	<section
 		class="relative flex h-[55vh] min-h-[440px] w-full items-center justify-center bg-black px-6 sm:h-[60vh] sm:min-h-[480px] sm:px-12 md:px-16 lg:px-24"
 	>
-		<img
+		<ShimmerImage
 			alt="Tour Packages Banner"
-			class="absolute inset-0 h-full w-full object-cover opacity-30"
+			class="h-full w-full object-cover opacity-30"
+			containerClass="absolute inset-0 h-full w-full overflow-hidden"
 			src={mountBaturSunriseImg}
+			theme="dark"
+			loading="eager"
+			fetchpriority="high"
 		/>
 		<div class="absolute inset-0 bg-linear-to-b from-black/80 via-black/40 to-black"></div>
 
@@ -375,10 +378,13 @@
 							href={`/packages/${pkg.slug}`}
 							class="relative block aspect-16/10 overflow-hidden rounded-2xl"
 						>
-							<img
+							<ShimmerImage
 								src={pkg.heroImage}
 								alt={pkg.title}
+								containerClass="relative h-full w-full overflow-hidden"
 								class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+								theme="dark"
+								loading="lazy"
 							/>
 							<div
 								class="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent"
