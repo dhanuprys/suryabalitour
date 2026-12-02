@@ -440,7 +440,11 @@
 
 						<!-- Action Link -->
 						<div class="flex items-center justify-between border-t border-white/10 pt-4 text-xs">
-							<span class="text-white/50">{pkg.addons.length} Add-ons</span>
+							{#if pkg.addons.length > 0}
+								<span class="text-white/50">{pkg.addons.length} Add-ons</span>
+							{:else}
+								<span class="text-white/50">{pkg.whatTheyWillSee.length} Highlights</span>
+							{/if}
 							<a
 								href={`/packages/${pkg.slug}`}
 								class="inline-flex items-center gap-1.5 text-sm font-semibold text-white underline underline-offset-4 transition-colors hover:text-white/70"

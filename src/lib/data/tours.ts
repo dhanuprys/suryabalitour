@@ -163,25 +163,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Ubud Side Day Tour 1 photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -320,25 +302,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Ubud Day Tour 2 photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -476,25 +440,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Nusa Dua Day Tour photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -588,25 +534,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Ubud Day Tour 3 photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -686,25 +614,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Blue Lagoon Day Tour photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -794,25 +704,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Kintamani Mount Batur Tour photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -892,25 +784,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Dolphin Tour photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -983,25 +857,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Nusa Penida Tour photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -1080,25 +936,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'East Bali Tour photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -1193,25 +1031,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Nusa Lembongan Island Tour photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -1283,25 +1103,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Jatiluwih And Tanah Lot Tour photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -1375,25 +1177,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Bali Besakih and Pengelipuran Tour photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -1465,25 +1249,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Bali Beach Tour photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -1539,25 +1305,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Banana Boat Benoa Water Sport photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -1612,25 +1360,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Donut Boat Benoa Water Sport photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -1681,25 +1411,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Jet Ski Benoa Water Sport with Instructor photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -1750,25 +1462,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Glass Bottom Boat and Turtle Conservation photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -1831,25 +1525,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Nusa Penida Snorkling Package All in photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -1921,25 +1597,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Nusa Penida West Trip Package All in photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -2011,25 +1669,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Nusa Penida East Trip Package All in photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -2101,25 +1741,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Nusa Penida Mix West and East Package photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -2191,25 +1813,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Ubud River Tubing Include Lunch photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -2296,25 +1900,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Ubud Quad Bike ATV Free Lunch photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	},
 	{
@@ -2377,25 +1963,7 @@ const rawTourPackages: RawTourPackageData[] = [
 				caption: 'Ubud River Rafting Include Lunch and Photo photo'
 			}
 		],
-		addons: [
-			{
-				id: 'lunch-buffet-package',
-				name: 'Authentic Indonesian Set / Buffet Lunch',
-				description: 'Enjoy delicious local dining overlooking picturesque island views.',
-				price: 10,
-				priceType: 'per_person',
-				unitLabel: 'per person'
-			},
-			{
-				id: 'personal-photographer',
-				name: 'Dedicated Photographer & Drone Documentation',
-				description:
-					'Professional photographer delivering edited high-resolution photos and 4K aerial footage within 24h.',
-				price: 60,
-				priceType: 'per_group',
-				unitLabel: 'per car'
-			}
-		],
+		addons: [],
 		pickupAreas: ['Ubud', 'Kuta', 'Seminyak', 'Canggu', 'Sanur', 'Nusa Dua', 'Jimbaran']
 	}
 ];

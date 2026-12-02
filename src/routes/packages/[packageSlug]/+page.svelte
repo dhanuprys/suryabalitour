@@ -336,61 +336,63 @@
 				</section>
 
 				<!-- Addons Section -->
-				<section class="space-y-6">
-					<div>
-						<p class="text-xs font-semibold tracking-widest text-white/50 uppercase">
-							- Customize Package
-						</p>
-						<h2 class="mt-1 text-3xl font-bold">Available Add-ons</h2>
-						<p class="mt-1 text-sm font-light text-white/60">
-							Enhance your tour experience. Select any add-ons to automatically add them to your
-							booking request.
-						</p>
-					</div>
+				{#if tour.addons.length > 0}
+					<section class="space-y-6">
+						<div>
+							<p class="text-xs font-semibold tracking-widest text-white/50 uppercase">
+								- Customize Package
+							</p>
+							<h2 class="mt-1 text-3xl font-bold">Available Add-ons</h2>
+							<p class="mt-1 text-sm font-light text-white/60">
+								Enhance your tour experience. Select any add-ons to automatically add them to your
+								booking request.
+							</p>
+						</div>
 
-					<div class="grid grid-cols-1 gap-4 md:grid-cols-2">
-						{#each tour.addons as addon (addon.id)}
-							{@const isSelected = selectedAddonIds.includes(addon.id)}
-							<button
-								type="button"
-								onclick={() => toggleAddon(addon.id)}
-								class="flex flex-col justify-between rounded-2xl border p-5 text-left transition-all {isSelected
-									? 'border-white bg-white/10 ring-1 ring-white'
-									: 'border-white/10 bg-neutral-900/60 hover:border-white/30'}"
-							>
-								<div class="space-y-2">
-									<div class="flex items-center justify-between">
-										<h4 class="font-bold text-white">{addon.name}</h4>
-										<span
-											class="shrink-0 rounded-full px-2.5 py-1 text-xs font-bold {isSelected
-												? 'bg-white text-black'
-												: 'bg-white/10 text-white'}"
+						<div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+							{#each tour.addons as addon (addon.id)}
+								{@const isSelected = selectedAddonIds.includes(addon.id)}
+								<button
+									type="button"
+									onclick={() => toggleAddon(addon.id)}
+									class="flex flex-col justify-between rounded-2xl border p-5 text-left transition-all {isSelected
+										? 'border-white bg-white/10 ring-1 ring-white'
+										: 'border-white/10 bg-neutral-900/60 hover:border-white/30'}"
+								>
+									<div class="space-y-2">
+										<div class="flex items-center justify-between">
+											<h4 class="font-bold text-white">{addon.name}</h4>
+											<span
+												class="shrink-0 rounded-full px-2.5 py-1 text-xs font-bold {isSelected
+													? 'bg-white text-black'
+													: 'bg-white/10 text-white'}"
+											>
+												+${addon.price}
+												{tour.currency}
+											</span>
+										</div>
+										{#if addon.description}
+											<p class="text-xs font-light text-white/70">
+												{addon.description}
+											</p>
+										{/if}
+									</div>
+
+									<div
+										class="mt-4 flex items-center justify-between border-t border-white/10 pt-3 text-xs"
+									>
+										<span class="tracking-wider text-white/50 uppercase"
+											>{addon.unitLabel ?? addon.priceType}</span
 										>
-											+${addon.price}
-											{tour.currency}
+										<span class="font-semibold {isSelected ? 'text-white' : 'text-white/40'}">
+											{isSelected ? 'Selected' : '+ Add Option'}
 										</span>
 									</div>
-									{#if addon.description}
-										<p class="text-xs font-light text-white/70">
-											{addon.description}
-										</p>
-									{/if}
-								</div>
-
-								<div
-									class="mt-4 flex items-center justify-between border-t border-white/10 pt-3 text-xs"
-								>
-									<span class="tracking-wider text-white/50 uppercase"
-										>{addon.unitLabel ?? addon.priceType}</span
-									>
-									<span class="font-semibold {isSelected ? 'text-white' : 'text-white/40'}">
-										{isSelected ? 'Selected' : '+ Add Option'}
-									</span>
-								</div>
-							</button>
-						{/each}
-					</div>
-				</section>
+								</button>
+							{/each}
+						</div>
+					</section>
+				{/if}
 			</div>
 
 			<!-- Right Column: Sticky Booking Form Sidebar (1 Col) -->
@@ -768,7 +770,11 @@
 
 						<!-- Action -->
 						<div class="flex items-center justify-between border-t border-white/10 pt-4 text-xs">
-							<span class="text-white/50">{rec.addons.length} Add-ons</span>
+							{#if rec.addons.length > 0}
+								<span class="text-white/50">{rec.addons.length} Add-ons</span>
+							{:else}
+								<span class="text-white/50">{rec.whatTheyWillSee.length} Highlights</span>
+							{/if}
 							<a
 								href={`/packages/${rec.slug}`}
 								class="inline-flex items-center gap-1.5 text-sm font-semibold text-white underline underline-offset-4 transition-colors hover:text-white/70"
