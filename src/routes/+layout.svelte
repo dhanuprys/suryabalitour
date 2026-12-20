@@ -14,7 +14,6 @@
 </script>
 
 <svelte:head>
-	<meta name="color-scheme" content="light dark" />
 	<link rel="icon" type="image/svg+xml" href={favicon} />
 	<meta name="theme-color" content="#000000" />
 	<meta property="og:site_name" content="Surya Bali Tour" />
