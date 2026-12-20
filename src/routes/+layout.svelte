@@ -3,6 +3,7 @@
 	import favicon from '#lib/assets/favicon.svg';
 	import { afterNavigate } from '$app/navigation';
 	import { trackPageView } from '#lib/analytics';
+	import MobileBottomNav from '#lib/components/blocks/MobileBottomNav.svelte';
 
 	let { children } = $props();
 
@@ -13,6 +14,7 @@
 </script>
 
 <svelte:head>
+	<meta name="color-scheme" content="light dark" />
 	<link rel="icon" type="image/svg+xml" href={favicon} />
 	<meta name="theme-color" content="#000000" />
 	<meta property="og:site_name" content="Surya Bali Tour" />
@@ -20,4 +22,8 @@
 	<meta name="twitter:card" content="summary_large_image" />
 </svelte:head>
 
-{@render children()}
+<div class="pb-16 md:pb-0">
+	{@render children()}
+</div>
+
+<MobileBottomNav />

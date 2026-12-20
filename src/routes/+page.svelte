@@ -54,7 +54,7 @@
 
 <HeaderBlock />
 
-<main class="overflow-x-hidden">
+<main id="main-content" class="overflow-x-hidden">
 	<HeroBlock />
 	<ThirdPartyListingsBlock />
 	<ExploreDestinationsBlock />

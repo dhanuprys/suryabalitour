@@ -7,3 +7,4 @@ export { default as CuratedGuidesBlock } from './CuratedGuidesBlock.svelte';
 export { default as SpotlightBlock } from './SpotlightBlock.svelte';
 export { default as HowToBookBlock } from './HowToBookBlock.svelte';
 export { default as FooterBlock } from './FooterBlock.svelte';
+export { default as MobileBottomNav } from './MobileBottomNav.svelte';
