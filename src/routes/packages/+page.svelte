@@ -142,7 +142,7 @@
 
 <HeaderBlock />
 
-<main class="min-h-screen bg-black text-white">
+<main id="main-content" class="min-h-screen bg-black text-white">
 	<!-- Hero Banner -->
 	<section
 		class="relative flex h-[55vh] min-h-[440px] w-full items-center justify-center bg-black px-6 sm:h-[60vh] sm:min-h-[480px] sm:px-12 md:px-16 lg:px-24"

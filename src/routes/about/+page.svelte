@@ -45,7 +45,7 @@
 
 <HeaderBlock />
 
-<main class="min-h-screen bg-black text-white">
+<main id="main-content" class="min-h-screen bg-black text-white">
 	<!-- Hero Section -->
 	<section
 		class="relative flex h-[60vh] min-h-[460px] w-full items-center justify-center bg-black px-6 sm:h-[70vh] sm:min-h-[520px] sm:px-12 md:px-16 lg:px-24"

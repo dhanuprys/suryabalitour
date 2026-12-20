@@ -132,7 +132,7 @@
 
 <HeaderBlock />
 
-<main class="min-h-screen bg-black pb-24 text-white md:pb-0">
+<main id="main-content" class="min-h-screen bg-black pb-24 text-white md:pb-0">
 	<!-- Full-bleed Hero Banner -->
 	<section
 		class="relative flex h-[60vh] min-h-[460px] w-full items-end bg-black px-6 pb-12 sm:h-[70vh] sm:min-h-[520px] sm:px-12 sm:pb-16 md:px-16 lg:px-24"
